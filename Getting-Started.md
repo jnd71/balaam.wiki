@@ -1,1 +1,2 @@
-asfasdfasfasdf
+# Balaam Getting Started
+In its infancy, Balaam revolves entirely around RESTFul JSON commands. Balaam requires you to create a user so it can associate any cached data with a particularly user. The good news is that since it doesn't want to sell you anything, it doesn't really care who you are as long as you have a valid username and password ( no emails! )
