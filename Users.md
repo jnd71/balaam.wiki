@@ -1,0 +1,1 @@
+The Users resource is like virtually any other Users resource.
